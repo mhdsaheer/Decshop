@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" />
+    <link rel="shortcut icon" href="images/favicon.jpg" type="image/x-icon">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Corby Sofas - Pages</title>
+    <style>
+        .header {
+            background-color: none;
+            background-image: none;
+        }
+
+        .parallax {
+            height: 100vh;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        #home {
+            background-image: url("https://images.unsplash.com/photo-1516131206008-dd041a9764fd?q=80&w=1780&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+        }
+
+        #services {
+            background-image: url("https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+        }
+
+        .content {
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .content h2 {
+            margin-top: 0;
+        }
+
+        .text {
+            font-size: 1.4em;
+            font-weight: 300;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outline"></div>
+    <div class="cursor"></div>
+    <!-- Header -->
+    <div class="wrapper-fluid sale-banner">
+        <p>Free Delivery on orders over £120. Don't miss discount. <a class="shop-sale" href="#">Shop now</a></p>
+        <div class="sale-links">
+            <a href="#"><span class="material-symbols-outlined">phone_in_talk</span>Customer service</a>
+            <a href="#"><span class="material-symbols-outlined">location_on</span>Find our store</a>
+            <a href="#"><span class="material-symbols-outlined">language</span>English</a>
+        </div>
+    </div>
+    <div class="wrapper-fluid header">
+        <!-- Nav Bar -->
+
+        <div class="nav-bar">
+            <img src="images/blue-logo.png" alt="">
+            <a href="index.html">Home</a>
+            <a href="#">Shop <span class="hot">HOT</span></a>
+            <a href="#">Collections</a>
+            <a href="pages.html">Pages</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <div class="nav-last">
+                <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#"><span class="material-symbols-outlined">
+                        local_mall
+                    </span></a>
+                <a href="account.html">My account</a>
+            </div>
+        </div>
+    </div>
+    <!-- Parallax effect -->
+    <section id="home" class="parallax"></section>
+    <section id="about" class="content">
+        <h2>Jokes</h2>
+        <p class="text typewrite" data-period="2000" data-type='[ "Eggs dont tell jokes — they crack", "Whats orange? A carrot.", "Bicycle fell— it was two-tired." ]'></p>
+        <!-- Star rating -->
+        <div class="rating">
+            <input type="radio" id="star5" name="rating" value="5">
+            <label for="star5"></label>
+            <input type="radio" id="star4" name="rating" value="4">
+            <label for="star4"></label>
+            <input type="radio" id="star3" name="rating" value="3">
+            <label for="star3"></label>
+            <input type="radio" id="star2" name="rating" value="2">
+            <label for="star2"></label>
+            <input type="radio" id="star1" name="rating" value="1">
+            <label for="star1"></label>
+          </div>
+    </section>
+    <section id="services" class="parallax"></section>
+  
+    <!-- Footer -->
+    <div class="wrapper-fluid footer">
+        <div class="wrapper footer-wrapper">
+            <div class="footer-logo">
+                <img src="images/logo-white.png" alt="">
+                <p>Lorem ipsum amet adipiscing elit to eiusmod ad tempor.</p>
+                <div class="footer-brand-logos">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-solid fa-basketball"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-list">
+                <h4>Categories</h4>
+                <a href="#">Bed room</a>
+                <a href="#">Living room</a>
+                <a href="#">Lightning</a>
+                <a href="#">Fabrics sofa</a>
+            </div>
+            <div class="footer-list">
+                <h4>Information</h4>
+                <a href="#">About us</a>
+                <a href="#">Contact us</a>
+                <a href="#">FAQs</a>
+                <a href="#">Payment</a>
+            </div>
+            <div class="footer-list">
+                <h4>Account</h4>
+                <a href="#">My account</a>
+                <a href="#">Orders</a>
+                <a href="#">Checkout</a>
+                <a href="#">My wishlists</a>
+            </div>
+            <div class="newsletter">
+                <h4>Newsletter</h4>
+                <p>Get everything you need succeed!</p>
+                <div class="placeholder">
+                    <p>Enter your email</p>
+                    <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+                <div class="newsletter-logos">
+                    <a href="#"><img src="images/visa-icon.png" alt=""></a>
+                    <a href="#"><img src="images/e-way-icon.png" alt=""></a>
+                    <a href="#"><img src="images/paypal-icon.png" alt=""></a>
+                    <a href="#"><img src="images/klarna-icon.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="wrapper final-footer">
+            <div class="left-final-footer">
+                <p>This site is protected by reCAPTCHA and the Google <a href="#">privacy policy</a> and terms of
+                    service apply.</p>
+                <p>© 2024 Crafto is Proudly Powered by <a href="#"> ThemeZaa</a></p>
+            </div>
+            <div class="right-final-footer">
+                <p>Need support?</p>
+                <a href="#">+1 234 567 8910</a>
+            </div>
+            <div class="right-final-footer">
+                <p> Customer care</p>
+                <a href="#">info@domain.com</a>
+            </div>
+        </div>
+    </div>
+    <div class="go-top">
+        <p class="go-top-text">Back To Top</p>
+    </div>
+    <script>
+        $(function () {
+
+            //Scroll event
+            $(window).scroll(function () {
+                var scrolled = $(window).scrollTop();
+                if (scrolled > 200) $('.go-top').fadeIn('slow');
+                if (scrolled < 200) $('.go-top').fadeOut('slow');
+            });
+
+            //Click event
+            $('.go-top').click(function () {
+                $("html, body").animate({ scrollTop: "0" }, 500);
+            });
+
+        });
+
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const links = document.querySelectorAll("nav ul li a");
+
+            for (const link of links) {
+                link.addEventListener("click", smoothScroll);
+            }
+
+            function smoothScroll(event) {
+                event.preventDefault();
+                const targetId = event.currentTarget.getAttribute("href").substring(1);
+                const targetSection = document.getElementById(targetId);
+
+                window.scrollTo({
+                    top: targetSection.offsetTop,
+                    behavior: "smooth"
+                });
+            }
+        });
+        var TxtType = function (el, toRotate, period) {
+            this.toRotate = toRotate;
+            this.el = el;
+            this.loopNum = 0;
+            this.period = parseInt(period, 10) || 2000;
+            this.txt = '';
+            this.tick();
+            this.isDeleting = false;
+        };
+
+        TxtType.prototype.tick = function () {
+            var i = this.loopNum % this.toRotate.length;
+            var fullTxt = this.toRotate[i];
+
+            if (this.isDeleting) {
+                this.txt = fullTxt.substring(0, this.txt.length - 1);
+            } else {
+                this.txt = fullTxt.substring(0, this.txt.length + 1);
+            }
+
+            this.el.innerHTML = '<span class="wrap">' + this.txt + '</span>';
+
+            var that = this;
+            var delta = 200 - Math.random() * 100;
+
+            if (this.isDeleting) { delta /= 2; }
+
+            if (!this.isDeleting && this.txt === fullTxt) {
+                delta = this.period;
+                this.isDeleting = true;
+            } else if (this.isDeleting && this.txt === '') {
+                this.isDeleting = false;
+                this.loopNum++;
+                delta = 500;
+            }
+
+            setTimeout(function () {
+                that.tick();
+            }, delta);
+        };
+
+        window.onload = function () {
+            var elements = document.getElementsByClassName('typewrite');
+            for (var i = 0; i < elements.length; i++) {
+                var toRotate = elements[i].getAttribute('data-type');
+                var period = elements[i].getAttribute('data-period');
+                if (toRotate) {
+                    new TxtType(elements[i], JSON.parse(toRotate), period);
+                }
+            }
+            // INJECT CSS
+            var css = document.createElement("style");
+            css.type = "text/css";
+            css.innerHTML = ".typewrite > .wrap { border-right: 0.08em solid #fff}";
+            document.body.appendChild(css);
+        };
+
+
+        //Cursor
+        let outline = document.querySelector('.outline');
+        let cursor = document.querySelector('.cursor');
+        let a = document.querySelectorAll('a');
+
+        document.addEventListener('mousemove', function (e) {
+            let x = e.clientX;
+            let y = e.clientY;
+            outline.style.transform = `translate(calc(${e.clientX}px - 50%), calc(${e.clientY}px - 50%) )`
+        });
+
+        document.addEventListener('mousemove', function (e) {
+            let x = e.clientX;
+            let y = e.clientY;
+            cursor.style.left = x + 'px';
+            cursor.style.top = y + 'px';
+        });
+
+
+
+        a.forEach(item => {
+            item.addEventListener('mouseover', () => {
+                outline.classList.add('hover');
+            });
+            item.addEventListener('mouseleave', () => {
+                outline.classList.remove('hover');
+            });
+        })
+
+
+    </script>
+</body>
+
+</html>

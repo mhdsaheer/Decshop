@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" />
+    <link rel="shortcut icon" href="images/favicon.jpg" type="image/x-icon">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <title>Corby Sofas - Pages</title>
+    <style>
+        body {
+            background-color: #e5eff3;
+        }
+
+        .header {
+            background-color: none;
+            background-image: none;
+        }
+
+
+        .login-container {
+            background: white;
+            border: 2px solid #000;
+            padding: 40px;
+            width: 320px;
+            box-shadow: 10px 10px 0 #000;
+            text-align: center;
+            margin: 50px auto;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #000;
+            box-shadow: 3px 3px 0 #000;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #ffcc00;
+            border: 2px solid #000;
+            padding: 12px;
+            width: 100%;
+            cursor: pointer;
+            box-shadow: 3px 3px 0 #000;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #ffeb3b;
+        }
+
+        @media (max-width: 600px) {
+            .login-container {
+                width: 90%;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outline"></div>
+    <div class="cursor"></div>
+    <!-- Header -->
+    <div class="wrapper-fluid sale-banner">
+        <p>Free Delivery on orders over £120. Don't miss discount. <a class="shop-sale" href="#">Shop now</a></p>
+        <div class="sale-links">
+            <a href="#"><span class="material-symbols-outlined">phone_in_talk</span>Customer service</a>
+            <a href="#"><span class="material-symbols-outlined">location_on</span>Find our store</a>
+            <a href="#"><span class="material-symbols-outlined">language</span>English</a>
+        </div>
+    </div>
+    <div class="wrapper-fluid header">
+        <!-- Nav Bar -->
+
+        <div class="nav-bar">
+            <img src="images/blue-logo.png" alt="">
+            <a href="index.html">Home</a>
+            <a href="#">Shop <span class="hot">HOT</span></a>
+            <a href="#">Collections</a>
+            <a href="pages.html">Pages</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <div class="nav-last">
+                <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#"><span class="material-symbols-outlined">
+                        local_mall
+                    </span></a>
+                <a href="account.html">My account</a>
+            </div>
+        </div>
+    </div>
+    <!-- login -->
+    <div class="login-container">
+        <h1>Login</h1>
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    <!-- Footer -->
+    <div class="wrapper-fluid footer">
+        <div class="wrapper footer-wrapper">
+            <div class="footer-logo">
+                <img src="images/logo-white.png" alt="">
+                <p>Lorem ipsum amet adipiscing elit to eiusmod ad tempor.</p>
+                <div class="footer-brand-logos">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-solid fa-basketball"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-list">
+                <h4>Categories</h4>
+                <a href="#">Bed room</a>
+                <a href="#">Living room</a>
+                <a href="#">Lightning</a>
+                <a href="#">Fabrics sofa</a>
+            </div>
+            <div class="footer-list">
+                <h4>Information</h4>
+                <a href="#">About us</a>
+                <a href="#">Contact us</a>
+                <a href="#">FAQs</a>
+                <a href="#">Payment</a>
+            </div>
+            <div class="footer-list">
+                <h4>Account</h4>
+                <a href="#">My account</a>
+                <a href="#">Orders</a>
+                <a href="#">Checkout</a>
+                <a href="#">My wishlists</a>
+            </div>
+            <div class="newsletter">
+                <h4>Newsletter</h4>
+                <p>Get everything you need succeed!</p>
+                <div class="placeholder">
+                    <p>Enter your email</p>
+                    <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+                <div class="newsletter-logos">
+                    <a href="#"><img src="images/visa-icon.png" alt=""></a>
+                    <a href="#"><img src="images/e-way-icon.png" alt=""></a>
+                    <a href="#"><img src="images/paypal-icon.png" alt=""></a>
+                    <a href="#"><img src="images/klarna-icon.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="wrapper final-footer">
+            <div class="left-final-footer">
+                <p>This site is protected by reCAPTCHA and the Google <a href="#">privacy policy</a> and terms of
+                    service apply.</p>
+                <p>© 2024 Crafto is Proudly Powered by <a href="#"> ThemeZaa</a></p>
+            </div>
+            <div class="right-final-footer">
+                <p>Need support?</p>
+                <a href="#">+1 234 567 8910</a>
+            </div>
+            <div class="right-final-footer">
+                <p> Customer care</p>
+                <a href="#">info@domain.com</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        document
+            .getElementById("loginForm")
+            .addEventListener("submit", function (event) {
+                event.preventDefault();
+                const username = document.getElementById("username").value;
+                const password = document.getElementById("password").value;
+
+                // You can add more advanced validation and authentication logic here
+                alert(`Username: ${username}\nPassword: ${password}`);
+            });
+
+        //Cursor
+        let outline = document.querySelector('.outline');
+        let cursor = document.querySelector('.cursor');
+        let a = document.querySelectorAll('a');
+
+        document.addEventListener('mousemove', function (e) {
+            let x = e.clientX;
+            let y = e.clientY;
+            outline.style.transform = `translate(calc(${e.clientX}px - 50%), calc(${e.clientY}px - 50%) )`
+        });
+
+        document.addEventListener('mousemove', function (e) {
+            let x = e.clientX;
+            let y = e.clientY;
+            cursor.style.left = x + 'px';
+            cursor.style.top = y + 'px';
+        });
+
+
+
+        a.forEach(item => {
+            item.addEventListener('mouseover', () => {
+                outline.classList.add('hover');
+            });
+            item.addEventListener('mouseleave', () => {
+                outline.classList.remove('hover');
+            });
+        })
+
+
+
+    </script>
+</body>
+
+</html>
